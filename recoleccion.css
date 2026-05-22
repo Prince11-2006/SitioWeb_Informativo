@@ -1,0 +1,641 @@
+/* recoleccion.css - Estilos de la página de recolección */
+/*
+    Aquí se definen los estilos de horarios, tarjetas informativas,
+    consulta oficial por barrios y recomendaciones previas a sacar la basura.
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Montserrat', sans-serif;
+    background-color: #FFFFFF;
+    color: #1E1E1E;
+    overflow-x: hidden;
+}
+
+/* ========== NAVBAR (igual que otras páginas) ========== */
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1280px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    border-radius: 60px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    padding: 12px 28px;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(76, 175, 80, 0.2);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    line-height: 1.2;
+}
+
+.leaf-icon {
+    font-size: 22px;
+    color: #4CAF50;
+    position: absolute;
+    top: -10px;
+    left: -8px;
+    transform: rotate(-10deg);
+}
+
+.logo-text {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: #1B4332;
+}
+
+.green-text {
+    color: #4CAF50;
+}
+
+.logo-sub {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #2c3e2f;
+}
+
+.green-sub {
+    color: #4CAF50;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    font-weight: 600;
+    color: #2d3e2b;
+    transition: 0.25s;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link.active, .nav-link:hover {
+    color: #4CAF50;
+    border-bottom-color: #4CAF50;
+}
+
+.btn-login {
+    background: #4CAF50;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+    box-shadow: 0 6px 14px rgba(76, 175, 80, 0.25);
+}
+
+.btn-login:hover {
+    background: #1B4332;
+    transform: scale(1.02);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+
+/* ========== TÍTULO PRINCIPAL ========== */
+.hero-recoleccion {
+    padding: 160px 2rem 3rem;
+    background: url('Imagenes/Arbol.webp') center center/cover no-repeat;
+    text-align: center;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.main-title {
+    font-size: 4rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    letter-spacing: -1px;
+    margin-bottom: 1rem;
+    text-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+}
+
+.subheadline {
+    font-size: 1.2rem;
+    color: #F3FFF5;
+    max-width: 650px;
+    margin: 0 auto;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* ========== TARJETA HORIZONTAL GRANDE ========== */
+.main-card {
+    padding: 3rem 2rem;
+}
+
+.card-horizontal {
+    display: flex;
+    flex-wrap: wrap;
+    background: linear-gradient(135deg, #1B4332, #2E7D32);
+    border-radius: 48px;
+    overflow: hidden;
+    box-shadow: 0 25px 40px -15px rgba(0,0,0,0.2);
+}
+
+.card-text {
+    flex: 1;
+    padding: 3rem;
+    color: white;
+}
+
+.card-text h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.card-text p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.btn-scroll {
+    background: white;
+    color: #1B4332;
+    padding: 12px 28px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.25s;
+}
+
+.btn-scroll:hover {
+    background: #F4C542;
+    color: #1B4332;
+    gap: 15px;
+}
+
+.card-image {
+    flex: 1;
+    background: #DFF6E4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.card-image img {
+    max-width: 100%;
+    border-radius: 32px;
+    box-shadow: 0 20px 30px -10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.card-image img:hover {
+    transform: scale(1.02);
+}
+
+/* ========== SECCIÓN HORARIOS ========== */
+.horarios {
+    padding: 4rem 2rem;
+    background: white;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #1B4332;
+    margin-bottom: 3rem;
+}
+
+.horarios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+}
+
+.horario-card {
+    background: white;
+    border-radius: 32px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.05);
+}
+
+.horario-card i {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.horario-card h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.horario-card p {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.hora {
+    display: inline-block;
+    background: rgba(0,0,0,0.05);
+    padding: 5px 12px;
+    border-radius: 40px;
+    font-weight: 600;
+}
+
+.horario-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 35px -12px rgba(0,0,0,0.15);
+}
+
+.image-card {
+    padding: 0;
+    overflow: hidden;
+    min-height: 300px;
+    border-bottom: none;
+}
+
+.horario-img {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-green { background: #DFF6E4; border-bottom: 4px solid #4CAF50; }
+.card-blue { background: #E3F2FD; border-bottom: 4px solid #4DA8DA; }
+.card-gray { background: #F5F5F5; border-bottom: 4px solid #9E9E9E; }
+.card-yellow { background: #FFF8E1; border-bottom: 4px solid #F4C542; }
+
+/* ========== INFORMACIÓN ADICIONAL ========== */
+.info-adicional {
+    padding: 3rem 2rem;
+    background: #F5F5F5;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+}
+
+.info-box {
+    background: white;
+    border-radius: 28px;
+    padding: 1.8rem;
+    text-align: center;
+    transition: 0.2s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+}
+
+.info-box i {
+    font-size: 2rem;
+    color: #4CAF50;
+    margin-bottom: 1rem;
+}
+
+.info-box h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #1B4332;
+}
+
+.info-box p {
+    color: #4a5b4a;
+}
+
+/* ========== CONSULTA Y ENLACE FACEBOOK ========== */
+.consulta {
+    padding: 4rem 2rem;
+}
+
+.consulta-card {
+    display: flex;
+    flex-wrap: wrap;
+    background: #eef8f1;
+    border-radius: 48px;
+    box-shadow: 0 25px 40px -12px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border: 1px solid rgba(76,175,80,0.2);
+}
+
+.consulta-texto {
+    flex: 2;
+    padding: 2.5rem;
+}
+
+.consulta-texto i {
+    font-size: 2.5rem;
+    color: #4CAF50;
+    margin-bottom: 1rem;
+}
+
+.consulta-texto h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #1B4332;
+}
+
+.consulta-texto p {
+    margin-bottom: 1.5rem;
+    color: #444;
+}
+
+.btn-facebook {
+    background: #1877F2;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 40px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-facebook:hover {
+    background: #0e5bc0;
+    transform: scale(1.02);
+}
+
+.consulta-qr {
+    flex: 1;
+    background: #dff3e5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.consulta-qr-img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 16px;
+    border: 2px solid rgba(76, 175, 80, 0.35);
+    box-shadow: 0 12px 22px -10px rgba(0,0,0,0.18);
+    margin-bottom: 1rem;
+}
+
+.consulta-qr p {
+    font-weight: 600;
+}
+
+/* ========== TIPS "ANTES DE SACAR LA BASURA" ========== */
+.tips-recoleccion {
+    padding: 4rem 2rem;
+    background: #E8F5E9;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.tip-item {
+    background: white;
+    border-radius: 28px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: 0.2s;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+}
+
+.tip-item i {
+    font-size: 2rem;
+    color: #4CAF50;
+    min-width: 50px;
+}
+
+.tip-item p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.tip-item strong {
+    color: #1B4332;
+}
+
+.tip-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 28px -8px rgba(76,175,80,0.2);
+}
+
+/* ========== FOOTER ========== */
+.footer-premium {
+    background: white;
+    padding: 3rem 2rem 1rem;
+    border-top: 1px solid rgba(76,175,80,0.15);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-cloud {
+    background: linear-gradient(180deg, #ffffff 0%, #f4f8f4 100%);
+    border-top: 1px solid rgba(76, 175, 80, 0.2);
+}
+
+.footer-top-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 0.9fr 1.55fr;
+    gap: 1.5rem;
+    padding: 0.6rem 0 1.4rem;
+}
+
+.footer-brand-head {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-brand-head i {
+    color: #3fa149;
+    font-size: 1.2rem;
+}
+
+.footer-brand-head h3 {
+    color: #15542b;
+    font-size: 1.35rem;
+}
+
+.footer-brand-col p {
+    color: #3a5240;
+    line-height: 1.45;
+    margin-bottom: 0.8rem;
+}
+
+.footer-social {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.footer-social a {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid rgba(76, 175, 80, 0.28);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #2f6e3a;
+    text-decoration: none;
+}
+
+.footer-links-col h4,
+.footer-contact-col h4 {
+    color: #1a4f2a;
+    margin-bottom: 0.55rem;
+    font-size: 1.1rem;
+}
+
+.footer-links-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.footer-links-col a {
+    color: #3c5142;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer-contact-sub {
+    color: #2f6040;
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+}
+
+.footer-contact-col p {
+    margin: 0.28rem 0;
+    color: #324f3a;
+    line-height: 1.35;
+}
+
+.footer-contact-col i {
+    color: #42a54d;
+    margin-right: 0.35rem;
+}
+
+.footer-contact-note a {
+    color: #18703a;
+    font-weight: 700;
+    text-decoration-thickness: 2px;
+}
+
+.footer-bottom-row {
+    border-top: 1px solid rgba(76, 175, 80, 0.2);
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.footer-mini-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.footer-mini-links a {
+    color: #52685a;
+    text-decoration: none;
+    font-size: 0.93rem;
+}
+
+.footer-bottom-row p {
+    color: #52685a;
+    font-size: 0.93rem;
+}
+
+.footer-bottom {
+    display: none;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1024px) {
+    .main-title { font-size: 3rem; }
+    .card-text h2 { font-size: 1.8rem; }
+}
+
+@media (max-width: 850px) {
+    .navbar { width: 95%; top: 12px; padding: 10px 20px; }
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 80px;
+        flex-direction: column;
+        background: rgba(255,255,255,0.98);
+        backdrop-filter: blur(20px);
+        width: 85%;
+        border-radius: 32px;
+        padding: 2rem;
+        gap: 1.8rem;
+        transition: 0.3s;
+        box-shadow: 0 20px 35px rgba(0,0,0,0.1);
+    }
+    .nav-menu.active { left: 5%; }
+    .menu-toggle { display: block; }
+    .hero-recoleccion { padding-top: 130px; }
+    .card-horizontal { flex-direction: column; }
+    .card-text { padding: 2rem; }
+    .card-image { padding: 1rem; }
+    .horarios-grid, .info-grid, .tips-grid { grid-template-columns: 1fr; }
+    .consulta-card { flex-direction: column; }
+    .footer-top-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+    .footer-bottom-row { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 550px) {
+    .main-title { font-size: 2.2rem; }
+    .section-title { font-size: 1.8rem; }
+    .tip-item { flex-direction: column; text-align: center; }
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Página para que la comunidad registre puntos críticos con nombre, ubicación, descripción y evidencia. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>EcoVida | Reportar punto crítico</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="reportar.css">
+</head>
+<body>
+
+    <!-- Navbar premium -->
+    <nav class="navbar glass-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf leaf-icon"></i>
+                <span class="logo-text">Eco<span class="green-text">Vida</span></span>
+                <div class="logo-sub">Quibdó <span class="green-sub">Limpio</span></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="inicio.html" class="nav-link">Inicio</a></li>
+                <li><a href="problema.html" class="nav-link">Problema</a></li>
+                <li><a href="recoleccion.html" class="nav-link">Recolección</a></li>
+                <li><a href="educacion.html" class="nav-link">Educación</a></li>
+                <li><a href="reportar.html" class="nav-link active">Reportar</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="sesion.html" class="btn-login">Iniciar sesión <i class="fas fa-arrow-right-to-bracket"></i></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Sección Hero: Mockup del teléfono + información -->
+        <section class="hero-reportar">
+            <div class="container hero-grid">
+                <!-- Columna izquierda: texto y lista -->
+                <div class="hero-text">
+                    <h1 class="main-title">REPORTAR</h1>
+                    <p class="hero-description">Tu voz es clave para mantener Quibdó limpio. Reporta puntos críticos y contribuye a una ciudad más saludable.</p>
+                    <ul class="report-list">
+                        <li><i class="fas fa-trash-alt"></i> Puntos críticos de basura</li>
+                        <li><i class="fas fa-dumpster"></i> Contenedores llenos o dañados</li>
+                        <li><i class="fas fa-smog"></i> Malos olores o contaminación</li>
+                        <li><i class="fas fa-exclamation-triangle"></i> Otros problemas ambientales</li>
+                    </ul>
+                </div>
+                <!-- Columna derecha: mockup del teléfono con mano -->
+                <div class="hero-mockup">
+                    <div class="mockup-container">
+                        <div class="hand-phone">
+                            <div class="phone">
+                                <div class="phone-notch"></div>
+                                <div class="phone-screen">
+                                    <!-- UI del formulario dentro del mockup -->
+                                    <div class="mockup-ui">
+                                        <h3>Reporta un punto crítico</h3>
+                                        <div class="mockup-field">
+                                            <i class="fas fa-tag"></i>
+                                            <span>Tipo de problema</span>
+                                            <div class="mockup-select">Basura acumulada ▼</div>
+                                        </div>
+                                        <div class="mockup-field">
+                                            <i class="fas fa-location-dot"></i>
+                                            <span>Ubicación</span>
+                                            <div class="mockup-input">Barrio, Calle, Referencia</div>
+                                        </div>
+                                        <div class="mockup-field">
+                                            <i class="fas fa-pen"></i>
+                                            <span>Descripción</span>
+                                            <div class="mockup-textarea">Describe el problema...</div>
+                                        </div>
+                                        <button class="mockup-btn">Enviar reporte <i class="fas fa-paper-plane"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Mano sosteniendo el teléfono (CSS puro + imagen opcional) -->
+                            <div class="hand"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulario real: aquí se capturan los datos que luego reportar.js valida y almacena. -->
+        <section class="form-section">
+            <div class="container">
+                <div class="form-card">
+                    <h2>Reporte ciudadano</h2>
+                    <p class="form-sub">Si conoces un punto crítico de acumulación de basura, comparte la información para priorizar su atención.</p>
+                    <form id="reportForm" action="#" method="post" enctype="multipart/form-data">
+                        <div class="form-group">
+                            <label for="nombre">Nombre <span style="color:#e53935">*</span></label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="ubicacion">Ubicación <span style="color:#e53935">*</span></label>
+                            <input type="text" id="ubicacion" name="ubicacion" placeholder="Barrio, Calle, Referencia del punto crítico" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="descripcion">Descripción del punto crítico <span style="color:#e53935">*</span></label>
+                            <textarea id="descripcion" name="descripcion" rows="4" placeholder="Describe el problema..." required></textarea>
+                        </div>
+                        <div class="form-group">
+                                <label for="foto">Fotos y videos<span style="color:#e53935">*</span></label>
+                            <div class="file-input">
+                                <label for="foto" class="file-btn" tabindex="0">Selecciona archivos</label>
+                                <input type="file" id="foto" name="foto" accept="image/*,video/*" multiple required style="display:none;">
+                                <span class="file-name">Ningún archivo seleccionado</span>
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar reporte <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Decoración adicional: hojas flotantes -->
+        <div class="leaf-bg leaf1"></div>
+        <div class="leaf-bg leaf2"></div>
+        <div class="leaf-bg leaf3"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-premium">
+        <div class="footer-container">
+            <div class="footer-items">
+                <div class="footer-item"><i class="fas fa-check-circle"></i> <span>Información clara y confiable</span></div>
+                <div class="footer-item"><i class="fas fa-users"></i> <span>Participación ciudadana</span></div>
+                <div class="footer-item"><i class="fas fa-chalkboard-user"></i> <span>Educación ambiental</span></div>
+                <div class="footer-item"><i class="fas fa-microchip"></i> <span>Tecnología al servicio del ambiente</span></div>
+                <div class="footer-item"><i class="fas fa-tree"></i> <span>Un Quibdó mejor es posible</span></div>
+            </div>
+            <div class="footer-bottom"><p>© 2025 EcoVida · Comprometidos con el cambio | #QuibdóLimpio</p></div>
+        </div>
+    </footer>
+
+    <script src="reportar.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Pantalla de autenticación: contiene las vistas de iniciar sesión y registrarse. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>EcoVida | Iniciar sesión o Registro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="sesion.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="logo-auth">
+                <i class="fas fa-leaf"></i>
+                <h2>Eco<span>Vida</span></h2>
+                <p>Quibdó Limpio</p>
+            </div>
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="login">Iniciar sesión</button>
+                <button class="tab-btn" data-tab="register">Registrarse</button>
+            </div>
+            <!-- Formulario de inicio de sesión: valida credenciales existentes. -->
+            <form id="loginForm" class="auth-form active">
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="loginEmail" placeholder="Correo electrónico" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="loginPassword" placeholder="Contraseña" required>
+                    <i class="fas fa-eye-slash toggle-password" data-target="loginPassword" style="cursor: pointer; margin-left: 8px;"></i>
+                </div>
+                <button type="submit" class="auth-btn">Ingresar <i class="fas fa-arrow-right-to-bracket"></i></button>
+                <p class="auth-message" id="loginMessage"></p>
+            </form>
+            <!-- Formulario de registro: crea nuevos usuarios dentro de localStorage. -->
+            <form id="registerForm" class="auth-form">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="regName" placeholder="Nombre completo" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="regEmail" placeholder="Correo electrónico" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="regPassword" placeholder="Contraseña" required>
+                    <i class="fas fa-eye-slash toggle-password" data-target="regPassword" style="cursor: pointer; margin-left: 8px;"></i>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="regConfirm" placeholder="Confirmar contraseña" required>
+                    <i class="fas fa-eye-slash toggle-password" data-target="regConfirm" style="cursor: pointer; margin-left: 8px;"></i>
+                </div>
+                <button type="submit" class="auth-btn">Crear cuenta <i class="fas fa-user-plus"></i></button>
+                <p class="auth-message" id="registerMessage"></p>
+            </form>
+        </div>
+    </div>
+    <script src="sesion.js"></script>
+</body>
+</html> 

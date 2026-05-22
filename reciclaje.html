@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Artículo educativo sobre separación correcta de residuos. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>EcoVida | Cómo separar residuos</title>
+    <!-- Mismas fuentes que en educacion.html -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="articulo.css">
+</head>
+<body>
+
+    <!-- Navbar idéntico al de educacion.html -->
+    <nav class="navbar glass-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf leaf-icon"></i>
+                <span class="logo-text">Eco<span class="green-text">Vida</span></span>
+                <div class="logo-sub">Quibdó <span class="green-sub">Limpio</span></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="inicio.html" class="nav-link">Inicio</a></li>
+                <li><a href="problema.html" class="nav-link">Problema</a></li>
+                <li><a href="recoleccion.html" class="nav-link">Recolección</a></li>
+                <li><a href="educacion.html" class="nav-link">Educación</a></li>
+                <li><a href="reportar.html" class="nav-link">Reportar</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="sesion.html" class="btn-login">Iniciar sesión <i class="fas fa-arrow-right-to-bracket"></i></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenedor central del artículo con imagen principal, texto y enlace de retorno. -->
+    <main class="article-container">
+        <article>
+            <h1>♻️ ¿Cómo separar correctamente los residuos?</h1>
+            <img src="Imagenes/Canecas.jpeg" alt="Canecas de reciclaje de colores" onerror="this.src='https://images.pexels.com/photos/6045364/recycling-bins-with-sorted-trash-6045364.jpg?auto=compress&cs=tinysrgb&w=1200'">
+            <div class="article-content">
+                <p>Separar los residuos en casa es el primer paso para un Quibdó más limpio. Sigue esta guía práctica:</p>
+                <h2>📦 Orgánicos (verde)</h2>
+                <p>Cáscaras de frutas, verduras, restos de comida, residuos de jardín.</p>
+                <h2>♻️ Reciclables (blanco/gris)</h2>
+                <p>Papel, cartón, vidrio, plásticos limpios, latas.</p>
+                <h2>⚠️ No reciclables (negro)</h2>
+                <p>Pañales, papel higiénico usado, residuos sanitarios.</p>
+                <h2>🔋 Especiales (puntos de acopio)</h2>
+                <p>Pilas, bombillas, aceite de cocina, medicamentos vencidos.</p>
+                <p>¡Cada pequeño gesto cuenta! Composta los orgánicos y reduce tu huella.</p>
+                <a href="educacion.html" class="back-link">← Volver a Educación</a>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer-premium">
+        <div class="footer-container">
+            <div class="footer-items">
+                <div class="footer-item"><i class="fas fa-check-circle"></i> <span>Información clara y confiable</span></div>
+                <div class="footer-item"><i class="fas fa-users"></i> <span>Participación ciudadana</span></div>
+                <div class="footer-item"><i class="fas fa-chalkboard-user"></i> <span>Educación ambiental</span></div>
+                <div class="footer-item"><i class="fas fa-microchip"></i> <span>Tecnología al servicio del ambiente</span></div>
+                <div class="footer-item"><i class="fas fa-tree"></i> <span>Un Quibdó mejor es posible</span></div>
+            </div>
+            <div class="footer-bottom"><p>© 2025 EcoVida · Comprometidos con el cambio | #QuibdóLimpio</p></div>
+        </div>
+    </footer>
+
+    <script src="articulo.js"></script>
+</body>
+</html>

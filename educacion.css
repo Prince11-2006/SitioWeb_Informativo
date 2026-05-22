@@ -1,0 +1,541 @@
+/* educacion.css - Estilos premium para la página Educación */
+/*
+    Controla la interfaz educativa:
+    - Hero superior.
+    - Barra de filtros.
+    - Tarjetas de artículos y consejos.
+    - Footer y versión responsive.
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Montserrat', sans-serif;
+    background-color: #FFFFFF;
+    color: #222222;
+    overflow-x: hidden;
+}
+
+/* --- Navbar (mismo estilo consistente) --- */
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1280px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 60px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    padding: 12px 28px;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(76, 175, 80, 0.2);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    line-height: 1.2;
+}
+
+.leaf-icon {
+    font-size: 22px;
+    color: #4CAF50;
+    position: absolute;
+    top: -10px;
+    left: -8px;
+    transform: rotate(-10deg);
+}
+
+.logo-text {
+    font-size: 1.7rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #1B4332;
+}
+
+.green-text {
+    color: #4CAF50;
+}
+
+.logo-sub {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #2c3e2f;
+    margin-left: 4px;
+}
+
+.green-sub {
+    color: #4CAF50;
+    font-weight: 700;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    font-weight: 600;
+    color: #2d3e2b;
+    transition: 0.25s;
+    font-size: 1rem;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link.active, .nav-link:hover {
+    color: #4CAF50;
+    border-bottom-color: #4CAF50;
+}
+
+.btn-login {
+    background: #4CAF50;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+    box-shadow: 0 6px 14px rgba(76, 175, 80, 0.25);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-login:hover {
+    background: #1B4332;
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(27, 67, 50, 0.3);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.7rem;
+    color: #1B4332;
+    cursor: pointer;
+}
+
+/* --- Título principal --- */
+.education-hero {
+    padding: 160px 2rem 3rem;
+    background: linear-gradient(120deg, rgba(15, 46, 30, 0.68), rgba(24, 73, 39, 0.52)), url('Imagenes/arboles.jpg') center center/cover no-repeat;
+    text-align: center;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.main-title {
+    font-size: 4rem;
+    font-weight: 800;
+    color: #f4fff1;
+    letter-spacing: -1px;
+    margin-bottom: 1rem;
+    text-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+.subheadline {
+    font-size: 1.2rem;
+    color: #e8f6e8;
+    max-width: 650px;
+    margin: 0 auto;
+    font-weight: 500;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Botones de categorías (filtros) --- */
+.filters-section {
+    padding: 1.5rem 2rem 2rem;
+    background: white;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.filter-btn {
+    background: white;
+    border: 1px solid #E0E0E0;
+    padding: 10px 26px;
+    border-radius: 60px;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #2d3e2b;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.filter-btn.active {
+    background: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+    box-shadow: 0 8px 18px rgba(76, 175, 80, 0.2);
+}
+
+.filter-btn:hover:not(.active) {
+    background: #E8F5E9;
+    border-color: #A5D6A7;
+    transform: translateY(-2px);
+}
+
+/* --- Grid de tarjetas educativas --- */
+.cards-section {
+    padding: 2rem 2rem 5rem;
+    background: white;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.edu-card {
+    background: white;
+    border-radius: 32px;
+    overflow: hidden;
+    box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    border: 1px solid rgba(0,0,0,0.03);
+}
+
+.edu-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 45px -12px rgba(76, 175, 80, 0.2);
+}
+
+.card-img {
+    height: 220px;
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.edu-card:hover .card-img img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 1.35rem 1.25rem 1.45rem;
+}
+
+.card-content h3 {
+    font-size: 2rem;
+    line-height: 1.15;
+    color: #132e22;
+    margin-bottom: 0.5rem;
+    font-weight: 800;
+}
+
+.card-content p {
+    font-size: 1rem;
+    color: #2f4437;
+    margin-bottom: 0.9rem;
+}
+
+.card-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #4CAF50;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px 18px;
+    border-radius: 999px;
+    box-shadow: 0 10px 18px rgba(76, 175, 80, 0.28);
+    transition: all 0.22s ease;
+}
+
+.card-btn:hover {
+    background: #2f8f34;
+    transform: translateY(-2px);
+}
+
+/* --- Footer --- */
+.footer-premium {
+    background: white;
+    padding: 3rem 2rem 1rem;
+    border-top: 1px solid rgba(76,175,80,0.15);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-cloud {
+    background: linear-gradient(180deg, #ffffff 0%, #f4f8f4 100%);
+    border-top: 1px solid rgba(76, 175, 80, 0.2);
+}
+
+.footer-top-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr 0.9fr 1.55fr;
+    gap: 1.5rem;
+    padding: 0.6rem 0 1.4rem;
+}
+
+.footer-brand-head {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-brand-head i {
+    color: #3fa149;
+    font-size: 1.2rem;
+}
+
+.footer-brand-head h3 {
+    color: #15542b;
+    font-size: 1.35rem;
+}
+
+.footer-brand-col p {
+    color: #3a5240;
+    line-height: 1.45;
+    margin-bottom: 0.8rem;
+}
+
+.footer-social {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.footer-social a {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid rgba(76, 175, 80, 0.28);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #2f6e3a;
+    text-decoration: none;
+}
+
+.footer-links-col h4,
+.footer-contact-col h4 {
+    color: #1a4f2a;
+    margin-bottom: 0.55rem;
+    font-size: 1.1rem;
+}
+
+.footer-links-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.footer-links-col a {
+    color: #3c5142;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer-contact-sub {
+    color: #2f6040;
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+}
+
+.footer-contact-col p {
+    margin: 0.28rem 0;
+    color: #324f3a;
+    line-height: 1.35;
+}
+
+.footer-contact-col i {
+    color: #42a54d;
+    margin-right: 0.35rem;
+}
+
+.footer-contact-note a {
+    color: #18703a;
+    font-weight: 700;
+    text-decoration-thickness: 2px;
+}
+
+.footer-bottom-row {
+    border-top: 1px solid rgba(76, 175, 80, 0.2);
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.footer-mini-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.footer-mini-links a {
+    color: #52685a;
+    text-decoration: none;
+    font-size: 0.93rem;
+}
+
+.footer-bottom-row p {
+    color: #52685a;
+    font-size: 0.93rem;
+}
+
+.footer-bottom {
+    display: none;
+}
+/* --- Footer (mismo de inicio) --- */
+.footer-premium {
+    background: white;
+    padding: 3rem 2rem 1rem;
+    border-top: 1px solid rgba(76,175,80,0.15);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+    color: #1e3a2f;
+    background: #F5F5F5;
+    padding: 10px 20px;
+    border-radius: 50px;
+    transition: 0.2s;
+}
+
+.footer-item i {
+    color: #4CAF50;
+    font-size: 1.3rem;
+}
+
+.footer-item:hover {
+    background: #e0f2e3;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 1.8rem;
+    font-size: 0.85rem;
+    color: #5c6e5a;
+    border-top: 1px solid #e5f0e5;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+    .main-title { font-size: 3.2rem; }
+}
+
+@media (max-width: 850px) {
+    .navbar { width: 95%; top: 12px; padding: 10px 20px; }
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 80px;
+        flex-direction: column;
+        background: rgba(255,255,255,0.98);
+        backdrop-filter: blur(20px);
+        width: 85%;
+        text-align: center;
+        border-radius: 32px;
+        padding: 2rem;
+        gap: 1.8rem;
+        transition: 0.3s;
+        box-shadow: 0 20px 35px rgba(0,0,0,0.1);
+    }
+    .nav-menu.active { left: 5%; }
+    .menu-toggle { display: block; }
+    .education-hero { padding-top: 130px; }
+    .main-title { font-size: 2.5rem; }
+    .subheadline { font-size: 1rem; }
+    .cards-grid { grid-template-columns: 1fr; }
+    .filter-btn { padding: 8px 20px; font-size: 0.85rem; }
+    .footer-top-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+    .footer-bottom-row { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 550px) {
+    .card-content h3 { font-size: 1.3rem; }
+    .filter-buttons { gap: 0.7rem; }
+}
+/* ========== ESTILOS PARA LAS TARJETAS DE CONSEJOS ========== */
+.consejo-card {
+    background: #E8F5E9;  /* verde pastel suave */
+    border: 1px solid #C8E6C9;
+    text-align: center;
+    padding: 2rem 1.5rem;
+    transition: all 0.3s ease;
+    border-radius: 32px;
+}
+
+.consejo-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 35px -12px rgba(76, 175, 80, 0.3);
+    background: white;
+}
+
+.card-icon {
+    font-size: 3rem;
+    color: #4CAF50;
+    margin-bottom: 1.2rem;
+}
+
+.consejo-card .card-content h3 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    font-family: 'Montserrat', serif;
+    color: #1B4332;
+    margin-bottom: 0.8rem;
+}
+
+.consejo-card .card-content p {
+    font-size: 0.95rem;
+    color: #2d4a2d;
+    line-height: 1.5;
+}

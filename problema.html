@@ -1,0 +1,309 @@
+<!-- problema.html -->
+<!-- Página informativa que explica el problema ambiental, muestra evidencias y reúne los reportes ciudadanos. -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>EcoVida | El Problema ambiental</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="problema.css">
+</head>
+<body>
+
+    <!-- Navbar glassmorfismo (igual que en inicio) -->
+    <nav class="navbar glass-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf leaf-icon"></i>
+                <span class="logo-text">Eco<span class="green-text">Vida</span></span>
+                <div class="logo-sub">Quibdó <span class="green-sub">Limpio</span></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="inicio.html" class="nav-link">Inicio</a></li>
+                <li><a href="problema.html" class="nav-link active">Problema</a></li>
+                <li><a href="recoleccion.html" class="nav-link">Recolección</a></li>
+                <li><a href="educacion.html" class="nav-link">Educación</a></li>
+                <li><a href="reportar.html" class="nav-link">Reportar</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="sesion.html" class="btn-login">Iniciar sesión <i class="fas fa-arrow-right-to-bracket"></i></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- SECCIÓN SUPERIOR: El Problema + imagen -->
+        <section class="problem-header">
+            <div class="container problem-intro">
+                <div class="problem-intro-text">
+                    <span class="intro-badge">NUESTRA REALIDAD</span>
+                    <h1 class="problem-question">¿Cuál es el problema en Quibdó?</h1>
+                    <p class="problem-copy">Cada día, nuestras calles, quebradas y ríos se llenan de basura sin control. La contaminación por residuos sólidos nos afecta la salud, el ambiente y la calidad de vida. Es hora de que como comunidad tomemos acciones concretas para cambiar esta realidad.</p>
+                </div>
+                <div class="problem-intro-image">
+                    <img src="Imagenes/Imagen1.jpg" alt="Problema ambiental en Quibdó" class="intro-square-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Franja visual intermedia usada como separador entre el encabezado y el bloque de causas. -->
+        <section class="problem-divider-strip">
+            <div class="container divider-slider" aria-hidden="true"></div>
+        </section>
+
+        <!-- TARJETAS DE ESTADÍSTICAS -->
+        <section class="stats-cards">
+            <div class="container">
+                <div class="stats-layout">
+                    <div class="stats-left">
+                        <h2 class="cards-heading">¿Por qué ocurre este problema?</h2>
+                        <div class="cards-grid">
+                            <div class="stat-card-glass">
+                                <div class="stat-mini-icon">🗑️</div>
+                                <h3 class="stat-title">Basura en espacios públicos</h3>
+                                <p class="stat-desc">Muchos ciudadanos arrojan residuos en calles, andenes y zonas comunes sin utilizar los puntos de recolección establecidos.</p>
+                            </div>
+                            <div class="stat-card-glass">
+                                <div class="stat-mini-icon">🕒</div>
+                                <h3 class="stat-title">Sacar la basura a deshoras</h3>
+                                <p class="stat-desc">Dejar los residuos en la calle fuera del horario de recolección es una de las principales causas de acumulación y malos olores en los barrios.</p>
+                            </div>
+                            <div class="stat-card-glass">
+                                <div class="stat-mini-icon">🚛</div>
+                                <h3 class="stat-title">Fallas en el servicio de recolección</h3>
+                                <p class="stat-desc">La cobertura y frecuencia del servicio de aseo no alcanza a todos los barrios, lo que genera puntos de acumulación prolongada.</p>
+                            </div>
+                            <div class="stat-card-glass">
+                                <div class="stat-mini-icon">📚</div>
+                                <h3 class="stat-title">Falta de educación ambiental</h3>
+                                <p class="stat-desc">La ausencia de campañas de sensibilización y educación desde temprana edad genera hábitos inadecuados en el manejo de los residuos.</p>
+                            </div>
+                            <div class="stat-card-glass">
+                                <div class="stat-mini-icon">🏗️</div>
+                                <h3 class="stat-title">Crecimiento urbano sin planificación</h3>
+                                <p class="stat-desc">El rápido crecimiento de la ciudad no ha sido acompañado de infraestructura suficiente para la gestión adecuada de los residuos sólidos.</p>
+                            </div>
+                            <div class="stat-card-glass">
+                                <div class="stat-mini-icon">♻️</div>
+                                <h3 class="stat-title">Sin separación en la fuente</h3>
+                                <p class="stat-desc">La mayoría de hogares no separa los residuos orgánicos, reciclables y peligrosos, lo que dificulta su tratamiento y aumenta el volumen de basura.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="problem-gallery-panel" aria-label="Galería de la problemática ambiental">
+                        <h3 class="gallery-title">Evidencias de la problemática</h3>
+                        <button class="gallery-main" id="gallery-main" type="button" aria-label="Abrir imagen en grande">
+                            <img id="gallery-main-image" src="Imagenes/Frente.jpg" alt="Frente" class="gallery-main-image">
+                        </button>
+                        <div class="gallery-thumbs" id="gallery-thumbs">
+                            <button class="gallery-thumb active" type="button" data-index="0" data-src="Imagenes/Frente.jpg" data-title="Frente"><img src="Imagenes/Frente.jpg" alt="Frente"></button>
+                            <button class="gallery-thumb" type="button" data-index="1" data-src="Imagenes/Calle.jpg" data-title="Calle"><img src="Imagenes/Calle.jpg" alt="Calle"></button>
+                            <button class="gallery-thumb" type="button" data-index="2" data-src="Imagenes/Sexta.jpg" data-title="Sexta"><img src="Imagenes/Sexta.jpg" alt="Sexta"></button>
+                            <button class="gallery-thumb" type="button" data-index="3" data-src="Imagenes/Septima.jpg" data-title="Septima"><img src="Imagenes/Septima.jpg" alt="Septima"></button>
+                            <button class="gallery-thumb" type="button" data-index="4" data-src="Imagenes/Reposo.jpg" data-title="Reposo"><img src="Imagenes/Reposo.jpg" alt="Reposo"></button>
+                            <button class="gallery-thumb" type="button" data-index="5" data-src="Imagenes/Lugar.jpg" data-title="Lugar"><img src="Imagenes/Lugar.jpg" alt="Lugar"></button>
+                            <button class="gallery-thumb" type="button" data-index="6" data-src="Imagenes/Contaminacion.jpeg" data-title="Contaminacion"><img src="Imagenes/Contaminacion.jpeg" alt="Contaminacion"></button>
+                            <button class="gallery-thumb" type="button" data-index="7" data-src="Imagenes/charco.jpeg" data-title="Charco"><img src="Imagenes/charco.jpeg" alt="Charco"></button>
+                        </div>
+                    </aside>
+                    </div>
+                </div>
+            </div>
+
+        <!-- Modal para ampliar las imágenes de la galería sin salir de la página. -->
+        <div class="gallery-modal" id="gallery-modal" aria-hidden="true">
+            <button class="gallery-close" id="gallery-close" type="button" aria-label="Cerrar visor">&times;</button>
+            <button class="gallery-nav gallery-prev" id="gallery-prev" type="button" aria-label="Imagen anterior">&#10094;</button>
+            <img id="gallery-modal-image" class="gallery-modal-image" src="" alt="Vista ampliada">
+            <button class="gallery-nav gallery-next" id="gallery-next" type="button" aria-label="Imagen siguiente">&#10095;</button>
+            <p class="gallery-caption" id="gallery-caption"></p>
+        </div>
+        </section>
+
+        <!-- BLOQUE CONSECUENCIAS (barra negra degradada) -->
+        <section class="consequences-bar">
+            <div class="container">
+                <h2 class="consequences-title">Consecuencias</h2>
+                <div class="consequences-grid">
+                    <div class="consequence-item">
+                        <i class="fas fa-tint"></i>
+                        <span>Contaminación del agua y suelo</span>
+                    </div>
+                    <div class="consequence-item">
+                        <i class="fas fa-paw"></i>
+                        <span>Pérdida de biodiversidad</span>
+                    </div>
+                    <div class="consequence-item">
+                        <i class="fas fa-lungs"></i>
+                        <span>Impacto en la salud humana</span>
+                    </div>
+                    <div class="consequence-item">
+                        <i class="fas fa-temperature-high"></i>
+                        <span>Cambio climático acelerado</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN LA SOLUCIÓN (dos columnas) -->
+        <section class="solution-section">
+            <div class="container solution-grid">
+                <div class="solution-text">
+                    <h2 class="green-title">La Solución</h2>
+                    <p class="solution-lead">Pequeñas acciones pueden generar un gran impacto.</p>
+                    <ul class="solution-points">
+                        <li><i class="fas fa-check-circle"></i> Ten lista tu bolsa antes de la hora de paso del carro recolector.</li>
+                        <li><i class="fas fa-check-circle"></i> Evita arrojar residuos en canales, esquinas o lotes vacíos.</li>
+                        <li><i class="fas fa-check-circle"></i> Habla con tu familia y vecinos para respetar el horario del barrio.</li>
+                        <li><i class="fas fa-check-circle"></i> Si observas un punto crítico, puedes reportarlo desde la sección de contacto.</li>
+                    </ul>
+                </div>
+                <div class="solution-image">
+                    <img src="Imagenes/Manos.jpg" alt="Manos" class="hope-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER FINAL ECOLOGICO -->
+        <section class="cta-banner">
+            <div class="cta-content">
+                <div class="leaf-deco-banner">
+                    <i class="fas fa-leaf"></i><i class="fas fa-seedling"></i><i class="fas fa-leaf"></i>
+                </div>
+                <h2>El cambio comienza contigo.</h2>
+                <p>Actúa hoy, por un mejor mañana.</p>
+                <a href="reportar.html" class="btn-ayudar">Quiero ayudar <i class="fas fa-heart"></i></a>
+            </div>
+        </section>
+        <!-- Sección de reportes ciudadanos: muestra puntos críticos reportados por la comunidad. -->
+<section id="reportesComunidad" class="reportes-comunidad">
+    <div class="container">
+        <h2 class="section-title">📢 PUNTOS CRITICOS REPORTADOS.</h2>
+        <div id="communityReportsList" class="reports-grid"></div>
+    </div>
+</section>
+    </main>
+
+    <!-- Footer Premium -->
+    <footer class="footer-premium footer-cloud">
+        <div class="footer-container">
+            <div class="footer-top-grid">
+                <div class="footer-brand-col">
+                    <div class="footer-brand-head">
+                        <i class="fas fa-leaf"></i>
+                        <h3>EcoVida</h3>
+                    </div>
+                    <p>Canal ciudadano para fortalecer la gestión ambiental de Quibdó con información clara y participación comunitaria.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Portal</h4>
+                    <a href="inicio.html">Inicio</a>
+                    <a href="problema.html">Problema</a>
+                    <a href="recoleccion.html">Recolección</a>
+                    <a href="educacion.html">Educación</a>
+                    <a href="reportar.html">Reportar</a>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Gestión</h4>
+                    <a href="https://quibdo-choco.gov.co" target="_blank" rel="noopener noreferrer">Atención al ciudadano</a>
+                    <a href="https://quibdo-choco.gov.co" target="_blank" rel="noopener noreferrer">PQRSD</a>
+                    <a href="#">Horarios de recolección</a>
+                    <a href="problema.html#reportesComunidad">Puntos críticos</a>
+                </div>
+
+                <div class="footer-contact-col">
+                    <h4>Contacto Directo</h4>
+                    <p class="footer-contact-sub">Secretaría de Planeación de Quibdó</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+5746725731">(4) 672 57 31</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:contactenos@quibdo-choco.gov.co">contactenos@quibdo-choco.gov.co</a></p>
+                    <p><i class="fas fa-envelope-open-text"></i> <a href="mailto:contacto@quibdo-choco-gov.co">contacto@quibdo-choco-gov.co</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Carrera 2 N° 24A-35, Oficina de Atención al Ciudadano</p>
+                    <p><i class="fas fa-clock"></i> Lunes a viernes, 8:00 a.m. a 12 m. y 2:00 p.m. a 6:00 p.m.</p>
+                    <p><i class="fas fa-user-tie"></i> Secretario: Germán Lucumí</p>
+                    <p class="footer-contact-note"><strong>PQRSD:</strong> <a href="http://quibdo-choco.gov.co" target="_blank" rel="noopener noreferrer">quibdo-choco.gov.co</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom-row">
+                <div class="footer-mini-links">
+                    <a href="#">Términos</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Cookies</a>
+                </div>
+                <p>© 2026 EcoVida. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="problema.js"></script>
+    <script src="auth.js"></script>
+
+    <script>
+    // Script embebido de apoyo:
+    // carga los reportes guardados en localStorage y permite calificarlos con estrellas.
+    // Se deja aquí porque depende directamente de la estructura visual de esta misma página.
+    // Cargar reportes para todos los visitantes
+    const seccionReportes = document.getElementById('reportesComunidad');
+    if (seccionReportes) {
+        // Recorre los reportes guardados y construye las tarjetas visibles en la cuadrícula.
+        function loadCommunityReports() {
+            const reports = JSON.parse(localStorage.getItem('ecovida_reports')) || [];
+            const container = document.getElementById('communityReportsList');
+            if (!container) return;
+            if (reports.length === 0) {
+                container.innerHTML = '<p style="text-align:center;">Aún no hay reportes. ¡Sé el primero en <a href="reportar.html">reportar</a>!</p>';
+                return;
+            }
+            container.innerHTML = reports.map(r => {
+                const rawLocation = r.ubicacion || r.barrio || r.lugar || '';
+                const location = String(rawLocation).trim();
+                const safeLocation = location && location.toLowerCase() !== 'undefined' && location.toLowerCase() !== 'null'
+                    ? location
+                    : 'Ubicación no indicada';
+                return `
+                <div class="report-card">
+                    <h3>📍 ${safeLocation}</h3>
+                    <p>${(r.descripcion || '').substring(0, 120)}${(r.descripcion || '').length > 120 ? '...' : ''}</p>
+                    ${r.foto ? `<img src="${r.foto}" style="max-width:100%; border-radius:16px; margin:10px 0;">` : ''}
+                    <small><i class="fas fa-user"></i> ${r.nombre || 'Usuario'} - ${new Date(r.fecha).toLocaleDateString()}</small>
+                    <div class="estrellas">
+                        ${[1,2,3,4,5].map(star => `<i class="fa-${r.estrellas >= star ? 'solid' : 'regular'} fa-star" data-id="${r.id}" data-star="${star}"></i>`).join('')}
+                    </div>
+                </div>
+            `;
+            }).join('');
+
+            // Manejo de clic en estrellas (valoración)
+            document.querySelectorAll('#communityReportsList .fa-star').forEach(star => {
+                star.addEventListener('click', (e) => {
+                    const reportId = parseInt(star.dataset.id);
+                    const starValue = parseInt(star.dataset.star);
+                    let reports = JSON.parse(localStorage.getItem('ecovida_reports')) || [];
+                    const report = reports.find(r => r.id === reportId);
+                    if (report) {
+                        report.estrellas = starValue;
+                        localStorage.setItem('ecovida_reports', JSON.stringify(reports));
+                        loadCommunityReports(); // recargar
+                    }
+                });
+            });
+        }
+        loadCommunityReports();
+    }
+    </script>
+</body>
+</html>

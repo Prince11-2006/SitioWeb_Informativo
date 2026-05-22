@@ -1,0 +1,207 @@
+<!-- educacion.html -->
+<!-- Página de educación ambiental: organiza contenidos y consejos por categorías filtrables. -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>EcoVida | Educación Ambiental</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="educacion.css">
+</head>
+<body>
+
+    <nav class="navbar glass-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf leaf-icon"></i>
+                <span class="logo-text">Eco<span class="green-text">Vida</span></span>
+                <div class="logo-sub">Quibdó <span class="green-sub">Limpio</span></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="inicio.html" class="nav-link">Inicio</a></li>
+                <li><a href="problema.html" class="nav-link">Problema</a></li>
+                <li><a href="recoleccion.html" class="nav-link">Recolección</a></li>
+                <li><a href="educacion.html" class="nav-link active">Educación</a></li>
+                <li><a href="reportar.html" class="nav-link">Reportar</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="sesion.html" class="btn-login">Iniciar sesión <i class="fas fa-arrow-right-to-bracket"></i></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Encabezado principal de la sección educativa. -->
+        <section class="education-hero">
+            <div class="container">
+                <h1 class="main-title">EDUCACIÓN</h1>
+                <p class="subheadline">Aprender a reciclar tambien es cuidar la vida<br>Con pequeñas acciones diarias podemos mantener nuestros barrios, rios y calles mas limpios.</p>
+            </div>
+        </section>
+
+        <!-- Filtros que permiten mostrar tarjetas según tipo de contenido. -->
+        <section class="filters-section">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="tips">Consejos</button>
+                    <button class="filter-btn" data-filter="reciclaje">Reciclaje</button>
+                    <button class="filter-btn" data-filter="ambiente">Ambiente</button>
+                    <button class="filter-btn" data-filter="salud">Salud</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cuadrícula principal con artículos educativos y consejos rápidos. -->
+        <section class="cards-section">
+            <div class="container">
+                <div class="cards-grid" id="cardsGrid">
+                    <!-- Tarjeta 1 - Reciclaje -->
+                    <div class="edu-card" data-category="reciclaje">
+                        <div class="card-img">
+                            <img src="Imagenes/Canecas.jpeg" alt="Canecas de reciclaje de colores">
+                        </div>
+                        <div class="card-content">
+                            <h3>¿Cómo separar correctamente los residuos?</h3>
+                            <p>Aprende a separar y clasificar los residuos desde tu hogar.</p>
+                            <a href="reciclaje.html" class="card-btn">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Tarjeta 2 - Ambiente / Hábitos -->
+                    <div class="edu-card" data-category="ambiente">
+                        <div class="card-img">
+                            <img src="Imagenes/Señor.jpg" alt="Señor">
+                        </div>
+                        <div class="card-content">
+                            <h3>5 hábitos que mejoran nuestro ambiente</h3>
+                            <p>Pequeñas acciones que generan grandes cambios.</p>
+                            <a href="habitos.html" class="card-btn">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <!-- Tarjeta 3 - Contaminación ríos -->
+                    <div class="edu-card" data-category="salud">
+                        <div class="card-img">
+                            <img src="Imagenes/RioAtrato.jpg" alt="Río Atrato">
+                        </div>
+                        <div class="card-content">
+                            <h3>¿Qué pasa con la basura que tiramos a los ríos?</h3>
+                            <p>Impactos ambientales y cómo prevenirlos.</p>
+                            <a href="rios.html" class="card-btn">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- ========== 6 TARJETAS DE CONSEJOS (ocultas inicialmente) ========== -->
+                    <div class="edu-card consejo-card" data-category="tips" style="display: none;">
+                        <div class="card-icon"><i class="fas fa-trash-alt"></i></div>
+                        <div class="card-content">
+                            <h3>Separa los residuos</h3>
+                            <p>Clasifica en aprovechables, orgánicos y no aprovechables para facilitar reciclaje y disposición final.</p>
+                        </div>
+                    </div>
+                    <div class="edu-card consejo-card" data-category="tips" style="display: none;">
+                        <div class="card-icon"><i class="fas fa-clock"></i></div>
+                        <div class="card-content">
+                            <h3>Respeta horarios</h3>
+                            <p>Evita sacar basura fuera de hora para prevenir acumulación, malos olores y dispersión por animales.</p>
+                        </div>
+                    </div>
+                    <div class="edu-card consejo-card" data-category="tips" style="display: none;">
+                        <div class="card-icon"><i class="fas fa-recycle"></i></div>
+                        <div class="card-content">
+                            <h3>Reduce desechables</h3>
+                            <p>Prefiere empaques reutilizables y evita plásticos de un solo uso en compras y consumo diario.</p>
+                        </div>
+                    </div>
+                    <div class="edu-card consejo-card" data-category="tips" style="display: none;">
+                        <div class="card-icon"><i class="fas fa-box-open"></i></div>
+                        <div class="card-content">
+                            <h3>Reutiliza en casa</h3>
+                            <p>Da un segundo uso a frascos, envases y materiales antes de desecharlos definitivamente.</p>
+                        </div>
+                    </div>
+                    <div class="edu-card consejo-card" data-category="tips" style="display: none;">
+                        <div class="card-icon"><i class="fas fa-water"></i></div>
+                        <div class="card-content">
+                            <h3>Cuida los cuerpos de agua</h3>
+                            <p>No arrojes residuos a canales o ríos. Su contaminación afecta salud pública y biodiversidad.</p>
+                        </div>
+                    </div>
+                    <div class="edu-card consejo-card" data-category="tips" style="display: none;">
+                        <div class="card-icon"><i class="fas fa-users"></i></div>
+                        <div class="card-content">
+                            <h3>Participa y reporta</h3>
+                            <p>Reporta puntos críticos y comparte información con vecinos para construir cultura ambiental.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-premium footer-cloud">
+        <div class="footer-container">
+            <div class="footer-top-grid">
+                <div class="footer-brand-col">
+                    <div class="footer-brand-head">
+                        <i class="fas fa-leaf"></i>
+                        <h3>EcoVida</h3>
+                    </div>
+                    <p>Canal ciudadano para fortalecer la gestión ambiental de Quibdó con información clara y participación comunitaria.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Portal</h4>
+                    <a href="inicio.html">Inicio</a>
+                    <a href="problema.html">Problema</a>
+                    <a href="recoleccion.html">Recolección</a>
+                    <a href="educacion.html">Educación</a>
+                    <a href="reportar.html">Reportar</a>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Gestión</h4>
+                    <a href="https://quibdo-choco.gov.co" target="_blank" rel="noopener noreferrer">Atención al ciudadano</a>
+                    <a href="https://quibdo-choco.gov.co" target="_blank" rel="noopener noreferrer">PQRSD</a>
+                    <a href="#">Horarios de recolección</a>
+                    <a href="problema.html#reportesComunidad">Puntos críticos</a>
+                </div>
+
+                <div class="footer-contact-col">
+                    <h4>Contacto Directo</h4>
+                    <p class="footer-contact-sub">Secretaría de Planeación de Quibdó</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+5746725731">(4) 672 57 31</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:contactenos@quibdo-choco.gov.co">contactenos@quibdo-choco.gov.co</a></p>
+                    <p><i class="fas fa-envelope-open-text"></i> <a href="mailto:contacto@quibdo-choco-gov.co">contacto@quibdo-choco-gov.co</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Carrera 2 N° 24A-35, Oficina de Atención al Ciudadano</p>
+                    <p><i class="fas fa-clock"></i> Lunes a viernes, 8:00 a.m. a 12 m. y 2:00 p.m. a 6:00 p.m.</p>
+                    <p><i class="fas fa-user-tie"></i> Secretario: Germán Lucumí</p>
+                    <p class="footer-contact-note"><strong>PQRSD:</strong> <a href="http://quibdo-choco.gov.co" target="_blank" rel="noopener noreferrer">quibdo-choco.gov.co</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom-row">
+                <div class="footer-mini-links">
+                    <a href="#">Términos</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Cookies</a>
+                </div>
+                <p>© 2026 EcoVida. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="educacion.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

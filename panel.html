@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Panel privado del usuario para editar perfil, foto y revisar reportes enviados. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoVida | Mi perfil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+    <nav class="navbar glass-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf leaf-icon"></i>
+                <span class="logo-text">Eco<span class="green-text">Vida</span></span>
+                <div class="logo-sub">Quibdó <span class="green-sub">Limpio</span></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="inicio.html" class="nav-link">Inicio</a></li>
+                <li><a href="problema.html" class="nav-link">Problema</a></li>
+                <li><a href="recoleccion.html" class="nav-link">Recolección</a></li>
+                <li><a href="educacion.html" class="nav-link">Educación</a></li>
+                <li><a href="reportar.html" class="nav-link">Reportar</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="sesion.html" class="btn-login">Iniciar sesión <i class="fas fa-arrow-right-to-bracket"></i></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Estructura de dos columnas: barra lateral para navegación y panel principal para contenido. -->
+    <div class="panel-container">
+        <aside class="sidebar">
+            <div class="user-avatar" id="avatarPreview">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <h3 id="userName">Usuario</h3>
+            <p id="userEmail">email@example.com</p>
+            <nav class="panel-nav">
+                <button class="panel-tab active" data-tab="profile">Mi perfil</button>
+                <button class="panel-tab" data-tab="myreports">Mis reportes</button>
+                <button id="logoutBtn" class="logout-btn">Cerrar sesión <i class="fas fa-sign-out-alt"></i></button>
+            </nav>
+        </aside>
+        <main class="panel-main">
+            <!-- Sección Perfil -->
+            <div id="profile" class="tab-content active">
+                <h2>Mi perfil</h2>
+                <div class="profile-form">
+                    <div class="avatar-upload">
+                        <div class="avatar-large" id="largeAvatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <input type="file" id="avatarInput" accept="image/*">
+                        <label for="avatarInput" class="upload-btn">Subir foto</label>
+                    </div>
+                    <div class="info-field">
+                        <label>Nombre</label>
+                        <input type="text" id="profileName" placeholder="Tu nombre completo">
+                    </div>
+                    <div class="info-field">
+                        <label>Correo electrónico</label>
+                        <input type="email" id="profileEmail" placeholder="tucorreo@ejemplo.com">
+                    </div>
+                    <div class="info-field">
+                        <label>Nueva contraseña</label>
+                        <div class="password-field">
+                            <input type="password" id="profileNewPassword" placeholder="Ingresa nueva contraseña">
+                            <button type="button" class="password-toggle" data-target="profileNewPassword" aria-label="Mostrar u ocultar contraseña">
+                                <i class="fas fa-eye-slash"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="info-field">
+                        <label>Confirmar nueva contraseña</label>
+                        <div class="password-field">
+                            <input type="password" id="profileConfirmPassword" placeholder="Confirma nueva contraseña">
+                            <button type="button" class="password-toggle" data-target="profileConfirmPassword" aria-label="Mostrar u ocultar contraseña">
+                                <i class="fas fa-eye-slash"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button id="saveProfileBtn" class="save-btn">Guardar todo</button>
+                        <button id="changePasswordBtn" class="save-btn secondary-btn">Actualizar contraseña</button>
+                    </div>
+                    <p id="profileMessage"></p>
+                    <p id="passwordMessage"></p>
+                </div>
+            </div>
+            <!-- Sección Mis reportes -->
+            <div id="myreports" class="tab-content">
+                <h2>Mis reportes</h2>
+                <div id="userReportsList" class="reports-list"></div>
+            </div>
+            <!-- Bloque informativo de configuración; hoy funciona como referencia rápida. -->
+            <div id="settings" class="tab-content">
+                <h2>Configuración de cuenta</h2>
+                <div class="settings-form">
+                    <div class="info-field">
+                        <label>Actualización rápida</label>
+                        <p class="settings-note">Los cambios de nombre, correo y contraseña se hacen en <strong>Mi perfil</strong>.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="auth.js"></script>
+    <script src="panel.js"></script>
+</body>
+</html>

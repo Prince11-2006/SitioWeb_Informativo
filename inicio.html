@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Página principal del sitio: presenta la propuesta de EcoVida y dirige al usuario a las secciones clave. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>EcoVida | Quibdó Limpio</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="inicio.css">
+</head>
+<body>
+
+    <!-- Navbar glassmorfismo -->
+    <nav class="navbar glass-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf leaf-icon"></i>
+                <span class="logo-text">Eco<span class="green-text">Vida</span></span>
+                <div class="logo-sub">Quibdó <span class="green-sub">Limpio</span></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="inicio.html" class="nav-link active">Inicio</a></li>
+                <li><a href="problema.html" class="nav-link">Problema</a></li>
+                <li><a href="recoleccion.html" class="nav-link">Recolección</a></li>
+                <li><a href="educacion.html" class="nav-link">Educación</a></li>
+                <li><a href="reportar.html" class="nav-link">Reportar</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="sesion.html" class="btn-login">Iniciar sesión <i class="fas fa-arrow-right-to-bracket"></i></a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-title-wrapper">
+                    <h1 class="hero-main-title">Eco<span class="hero-green">Vida</span></h1>
+                    <div class="leaf-deco">
+                        <i class="fas fa-leaf"></i><i class="fas fa-seedling"></i><i class="fas fa-leaf"></i>
+                    </div>
+                </div>
+                <h2 class="hero-subtitle">Juntos por un Quibdó más <span class="highlight-green">limpio y saludable</span></h2>
+                <p class="hero-description">Informamos, educamos y conectamos a la comunidad para mejorar el manejo de los residuos sólidos y proteger nuestro entorno.</p>
+                <div class="hero-buttons">
+                    <a href="problema.html#reportesComunidad" class="btn btn-danger" style="background:#e6f9ed;color:#1a3c2b;font-weight:700;border:2px solid #2ecc71;"><i class="fas fa-bullhorn"></i> Puntos críticos reportados</a>
+                    <a href="problema.html" class="btn btn-primary"><i class="fas fa-chart-line"></i> Conoce el problema</a>
+                    <a href="recoleccion.html" class="btn btn-azure"><i class="fas fa-truck-fast"></i> Recolección</a>
+                    <a href="reportar.html" class="btn btn-lime"><i class="fas fa-map-marker-alt"></i> Reporta un punto</a>
+                </div>
+            </div>
+        </div>
+        <div class="custom-shape-divider">
+            <svg class="wave-layer wave-back" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,34C150,84,320,8,500,44C675,78,850,22,1040,48C1110,58,1160,56,1200,50V120H0Z" class="shape-fill"></path>
+            </svg>
+            <svg class="wave-layer wave-mid" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,52C145,98,310,30,500,58C695,86,880,16,1060,46C1120,56,1165,54,1200,50V120H0Z" class="shape-fill"></path>
+            </svg>
+            <svg class="wave-layer wave-front" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,66C180,112,360,22,580,50C790,78,970,118,1200,84V120H0Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ¿Por qué es importante? -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">¿POR QUÉ ES IMPORTANTE?</h2>
+                <p class="section-sub">Pequeñas acciones hoy, grandes cambios mañana.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-trash-alt"></i></div>
+                    <div class="stat-number">+65%</div>
+                    <p class="stat-text">De los residuos no tienen un manejo adecuado.</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-water"></i></div>
+                    <div class="stat-number">+80</div>
+                    <p class="stat-text">Toneladas de basura terminan en nuestros ríos cada mes.</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-hospital-user"></i></div>
+                    <div class="stat-number">+300</div>
+                    <p class="stat-text">Enfermedades relacionadas con la contaminación cada año.</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-city"></i></div>
+                    <div class="stat-number">1 Ciudad</div>
+                    <p class="stat-text">Unidos podemos lograr un Quibdó más limpio y sostenible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nuestra misión: resume el propósito del proyecto y enlaza a la sección educativa. -->
+    <section class="mission-section">
+        <div class="mission-container">
+            <div class="mission-text">
+                <h2 class="mission-title">NUESTRA MISIÓN</h2>
+                <p class="mission-description">Promover la cultura ambiental, informar sobre la recolección, educar a nuestra comunidad y permitir que todos participemos en la solución.</p>
+                <a href="educacion.html" class="btn-mission">Cual es la educacion para ti <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="mission-illustration">
+                <div class="globe-leaf">
+                    <img src="Imagenes/MujerResiclando.jpg" alt="Mujer reciclando" class="mission-logo-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Premium -->
+    <footer class="footer-premium footer-cloud">
+        <div class="footer-container">
+            <div class="footer-top-grid">
+                <div class="footer-brand-col">
+                    <div class="footer-brand-head">
+                        <i class="fas fa-leaf"></i>
+                        <h3>EcoVida</h3>
+                    </div>
+                    <p>Canal ciudadano para fortalecer la gestión ambiental de Quibdó con información clara y participación comunitaria.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Portal</h4>
+                    <a href="inicio.html">Inicio</a>
+                    <a href="problema.html">Problema</a>
+                    <a href="recoleccion.html">Recolección</a>
+                    <a href="educacion.html">Educación</a>
+                    <a href="reportar.html">Reportar</a>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Gestión</h4>
+                    <a href="https://quibdo-choco.gov.co" target="_blank" rel="noopener noreferrer">Atención al ciudadano</a>
+                    <a href="https://quibdo-choco.gov.co" target="_blank" rel="noopener noreferrer">PQRSD</a>
+                    <a href="#">Horarios de recolección</a>
+                    <a href="problema.html#reportesComunidad">Puntos críticos</a>
+                </div>
+
+                <div class="footer-contact-col">
+                    <h4>Contacto Directo</h4>
+                    <p class="footer-contact-sub">Secretaría de Planeación de Quibdó</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+5746725731">(4) 672 57 31</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:contactenos@quibdo-choco.gov.co">contactenos@quibdo-choco.gov.co</a></p>
+                    <p><i class="fas fa-envelope-open-text"></i> <a href="mailto:contacto@quibdo-choco-gov.co">contacto@quibdo-choco-gov.co</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Carrera 2 N° 24A-35, Oficina de Atención al Ciudadano</p>
+                    <p><i class="fas fa-clock"></i> Lunes a viernes, 8:00 a.m. a 12 m. y 2:00 p.m. a 6:00 p.m.</p>
+                    <p><i class="fas fa-user-tie"></i> Secretario: Germán Lucumí</p>
+                    <p class="footer-contact-note"><strong>PQRSD:</strong> <a href="http://quibdo-choco.gov.co" target="_blank" rel="noopener noreferrer">quibdo-choco.gov.co</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom-row">
+                <div class="footer-mini-links">
+                    <a href="#">Términos</a>
+                    <a href="#">Privacidad</a>
+                    <a href="#">Cookies</a>
+                </div>
+                <p>© 2026 EcoVida. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="inicio.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>
